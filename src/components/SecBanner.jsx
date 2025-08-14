@@ -6,7 +6,7 @@ function SecBanner() {
       {/* Left Image Section */}
       <div className="md:w-1/2 flex justify-center order-2 md:order-1 h-[35rem] ">
         <img
-          src="/public/aykays-images/Group-3.png"
+          src="/aykays-images/Group-3.png"
           alt="mobile img"
           className="sm:h-[90%] h-[60%] mt-6 sm:mt-10 object-contain"
         />

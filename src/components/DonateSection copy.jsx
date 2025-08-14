@@ -24,13 +24,13 @@ function DonateSection() {
     <div className="flex-1 flex justify-center items-end gap-6 w-full border-b-4 border-red-800">
       {/* Back Phone */}
       <img
-        src="/public/aykays-images/iphone-14-short.png"
+        src="/aykays-images/iphone-14-short.png"
         alt="Phone short"
         className="w-32 sm:w-40 md:w-48 lg:w-56 object-contain relative z-0 translate-x-3"
       />
       {/* Front Phone */}
       <img
-        src="/public/aykays-images/iphone-14.png"
+        src="/aykays-images/iphone-14.png"
         alt="Phone"
         className="w-36 sm:w-44 md:w-52 lg:w-64 object-contain relative z-10 -translate-x-3"
       />

@@ -77,13 +77,13 @@ Download MyBindle Now and Be a Part of a Community That’s Always Evolving!
     <div className="flex-1 flex justify-center items-end gap-6 w-full ">
       {/* Back Phone */}
       <img
-        src="/public/aykays-images/lastphoneshort.png"
+        src="/aykays-images/lastphoneshort.png"
         alt="Phone short"
         className="w-32 sm:w-40 md:w-48 lg:w-56 object-contain relative z-0 translate-x-3"
       />
       {/* Front Phone */}
       <img
-        src="/public/aykays-images/lastphone.png"
+        src="/aykays-images/lastphone.png"
         alt="Phone"
         className="w-36 sm:w-44 md:w-52 lg:w-64 object-contain relative z-10 -translate-x-3"
       />

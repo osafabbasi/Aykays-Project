@@ -7,7 +7,7 @@ function Hero() {
         <div className='sm:h-[30rem] h-[25rem] md:h-[38rem] w-full bg-[#FF5349]'>
           {/* navbar */}
           <div className='h-[2rem] sm:h-[4rem] w-full flex justify-center items-end'>
-            <img src="/public/aykays-images/Group-2.png" alt="logo" className='sm:h-[70%] h-[6vw] object-contain mr-4' />
+            <img src="/aykays-images/Group-2.png" alt="logo" className='sm:h-[70%] h-[6vw] object-contain mr-4' />
             <h2 className='text-white font-semibold text-md sm:text-3xl'>Mybindle</h2>
           </div>
           <div className='flex justify-evenly'>
@@ -22,7 +22,7 @@ function Hero() {
             </div>
 
             <div className='md:h-[39rem] sm:h-[30rem] mt-10 h-[20rem] w-[40%]  flex sm:items-center items-end '>
-              <img src="/public/aykays-images/mobile-img.png" alt="mobile img" className='h-[82%] z-2 -mt-8 object-contain' />
+              <img src="/aykays-images/mobile-img.png" alt="mobile img" className='h-[82%] z-2 -mt-8 object-contain' />
             </div>
           </div>
         </div>
